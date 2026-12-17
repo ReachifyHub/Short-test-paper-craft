@@ -1,0 +1,7 @@
+{
+  "remotion": {
+    "entrypoint": "src/index.ts",
+    "composition_id": "Main",
+    "input_props": {}
+  }
+}

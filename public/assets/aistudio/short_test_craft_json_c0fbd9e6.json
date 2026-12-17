@@ -1,0 +1,494 @@
+{
+  "transcript": "George Trevor was hired to build a mountain mansion full of hidden passages and secret underground tunnels. He thought he was designing a masterpiece. He never knew Oswald Spencer was hiding a secret biological lab beneath it. Once the mansion stood complete, Trevor knew too much. So Spencer invited him back and sealed every exit. He drew every hidden wall in that house, and it still became his tomb.",
+  "duration": 0,
+  "words": [
+    {
+      "word": "george",
+      "start": 0.0,
+      "end": 0.39999998,
+      "confidence": 0.9264323,
+      "punctuated_word": "George"
+    },
+    {
+      "word": "trevor",
+      "start": 0.39999998,
+      "end": 0.88,
+      "confidence": 0.99902344,
+      "punctuated_word": "Trevor"
+    },
+    {
+      "word": "was",
+      "start": 0.88,
+      "end": 1.36,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "hired",
+      "start": 1.36,
+      "end": 1.8399999,
+      "confidence": 1.0,
+      "punctuated_word": "hired"
+    },
+    {
+      "word": "to",
+      "start": 1.8399999,
+      "end": 2.08,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "build",
+      "start": 2.08,
+      "end": 2.48,
+      "confidence": 1.0,
+      "punctuated_word": "build"
+    },
+    {
+      "word": "a",
+      "start": 2.48,
+      "end": 2.8,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "mountain",
+      "start": 2.8,
+      "end": 3.28,
+      "confidence": 0.99902344,
+      "punctuated_word": "mountain"
+    },
+    {
+      "word": "mansion",
+      "start": 3.28,
+      "end": 4.08,
+      "confidence": 1.0,
+      "punctuated_word": "mansion"
+    },
+    {
+      "word": "full",
+      "start": 4.4,
+      "end": 4.88,
+      "confidence": 0.9013672,
+      "punctuated_word": "full"
+    },
+    {
+      "word": "of",
+      "start": 4.88,
+      "end": 5.12,
+      "confidence": 1.0,
+      "punctuated_word": "of"
+    },
+    {
+      "word": "hidden",
+      "start": 5.12,
+      "end": 5.52,
+      "confidence": 1.0,
+      "punctuated_word": "hidden"
+    },
+    {
+      "word": "passages",
+      "start": 5.52,
+      "end": 6.4,
+      "confidence": 1.0,
+      "punctuated_word": "passages"
+    },
+    {
+      "word": "and",
+      "start": 6.64,
+      "end": 7.04,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "secret",
+      "start": 7.04,
+      "end": 7.68,
+      "confidence": 1.0,
+      "punctuated_word": "secret"
+    },
+    {
+      "word": "underground",
+      "start": 7.68,
+      "end": 8.24,
+      "confidence": 1.0,
+      "punctuated_word": "underground"
+    },
+    {
+      "word": "tunnels",
+      "start": 8.24,
+      "end": 9.12,
+      "confidence": 1.0,
+      "punctuated_word": "tunnels."
+    },
+    {
+      "word": "he",
+      "start": 9.76,
+      "end": 10.08,
+      "confidence": 1.0,
+      "punctuated_word": "He"
+    },
+    {
+      "word": "thought",
+      "start": 10.08,
+      "end": 10.4,
+      "confidence": 1.0,
+      "punctuated_word": "thought"
+    },
+    {
+      "word": "he",
+      "start": 10.4,
+      "end": 10.559999,
+      "confidence": 1.0,
+      "punctuated_word": "he"
+    },
+    {
+      "word": "was",
+      "start": 10.559999,
+      "end": 10.719999,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "designing",
+      "start": 10.719999,
+      "end": 11.12,
+      "confidence": 1.0,
+      "punctuated_word": "designing"
+    },
+    {
+      "word": "a",
+      "start": 11.12,
+      "end": 11.36,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "masterpiece",
+      "start": 11.36,
+      "end": 12.0,
+      "confidence": 1.0,
+      "punctuated_word": "masterpiece."
+    },
+    {
+      "word": "he",
+      "start": 12.735,
+      "end": 13.055,
+      "confidence": 1.0,
+      "punctuated_word": "He"
+    },
+    {
+      "word": "never",
+      "start": 13.055,
+      "end": 13.535,
+      "confidence": 1.0,
+      "punctuated_word": "never"
+    },
+    {
+      "word": "knew",
+      "start": 13.535,
+      "end": 14.094999,
+      "confidence": 1.0,
+      "punctuated_word": "knew"
+    },
+    {
+      "word": "oswald",
+      "start": 14.095,
+      "end": 14.575,
+      "confidence": 0.9296875,
+      "punctuated_word": "Oswald"
+    },
+    {
+      "word": "spencer",
+      "start": 14.575,
+      "end": 15.055,
+      "confidence": 1.0,
+      "punctuated_word": "Spencer"
+    },
+    {
+      "word": "was",
+      "start": 15.055,
+      "end": 15.375,
+      "confidence": 1.0,
+      "punctuated_word": "was"
+    },
+    {
+      "word": "hiding",
+      "start": 15.375,
+      "end": 15.775,
+      "confidence": 1.0,
+      "punctuated_word": "hiding"
+    },
+    {
+      "word": "a",
+      "start": 15.775,
+      "end": 16.015,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "secret",
+      "start": 16.015,
+      "end": 16.494999,
+      "confidence": 1.0,
+      "punctuated_word": "secret"
+    },
+    {
+      "word": "biological",
+      "start": 16.494999,
+      "end": 17.135,
+      "confidence": 1.0,
+      "punctuated_word": "biological"
+    },
+    {
+      "word": "lab",
+      "start": 17.135,
+      "end": 17.455,
+      "confidence": 1.0,
+      "punctuated_word": "lab"
+    },
+    {
+      "word": "beneath",
+      "start": 17.455,
+      "end": 17.775,
+      "confidence": 1.0,
+      "punctuated_word": "beneath"
+    },
+    {
+      "word": "it",
+      "start": 17.775,
+      "end": 18.335,
+      "confidence": 1.0,
+      "punctuated_word": "it."
+    },
+    {
+      "word": "once",
+      "start": 19.295,
+      "end": 19.695,
+      "confidence": 1.0,
+      "punctuated_word": "Once"
+    },
+    {
+      "word": "the",
+      "start": 19.695,
+      "end": 19.935,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "mansion",
+      "start": 19.935,
+      "end": 20.335,
+      "confidence": 0.9995117,
+      "punctuated_word": "mansion"
+    },
+    {
+      "word": "stood",
+      "start": 20.335,
+      "end": 20.735,
+      "confidence": 1.0,
+      "punctuated_word": "stood"
+    },
+    {
+      "word": "complete",
+      "start": 20.735,
+      "end": 21.455,
+      "confidence": 0.99902344,
+      "punctuated_word": "complete,"
+    },
+    {
+      "word": "trevor",
+      "start": 22.095001,
+      "end": 22.415,
+      "confidence": 1.0,
+      "punctuated_word": "Trevor"
+    },
+    {
+      "word": "knew",
+      "start": 22.415,
+      "end": 22.654999,
+      "confidence": 1.0,
+      "punctuated_word": "knew"
+    },
+    {
+      "word": "too",
+      "start": 22.654999,
+      "end": 22.895,
+      "confidence": 1.0,
+      "punctuated_word": "too"
+    },
+    {
+      "word": "much",
+      "start": 22.895,
+      "end": 23.055,
+      "confidence": 0.9189453,
+      "punctuated_word": "much."
+    },
+    {
+      "word": "so",
+      "start": 24.174936,
+      "end": 24.574936,
+      "confidence": 0.99902344,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "spencer",
+      "start": 24.574936,
+      "end": 25.134937,
+      "confidence": 1.0,
+      "punctuated_word": "Spencer"
+    },
+    {
+      "word": "invited",
+      "start": 25.134937,
+      "end": 25.694937,
+      "confidence": 1.0,
+      "punctuated_word": "invited"
+    },
+    {
+      "word": "him",
+      "start": 25.694937,
+      "end": 25.854937,
+      "confidence": 1.0,
+      "punctuated_word": "him"
+    },
+    {
+      "word": "back",
+      "start": 25.854937,
+      "end": 26.414936,
+      "confidence": 1.0,
+      "punctuated_word": "back"
+    },
+    {
+      "word": "and",
+      "start": 26.814938,
+      "end": 27.214937,
+      "confidence": 0.9980469,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "sealed",
+      "start": 27.214937,
+      "end": 28.014936,
+      "confidence": 1.0,
+      "punctuated_word": "sealed"
+    },
+    {
+      "word": "every",
+      "start": 28.014936,
+      "end": 28.414936,
+      "confidence": 1.0,
+      "punctuated_word": "every"
+    },
+    {
+      "word": "exit",
+      "start": 28.414936,
+      "end": 29.214935,
+      "confidence": 1.0,
+      "punctuated_word": "exit."
+    },
+    {
+      "word": "he",
+      "start": 30.014936,
+      "end": 30.414936,
+      "confidence": 1.0,
+      "punctuated_word": "He"
+    },
+    {
+      "word": "drew",
+      "start": 30.414936,
+      "end": 30.734936,
+      "confidence": 1.0,
+      "punctuated_word": "drew"
+    },
+    {
+      "word": "every",
+      "start": 30.734936,
+      "end": 31.134937,
+      "confidence": 1.0,
+      "punctuated_word": "every"
+    },
+    {
+      "word": "hidden",
+      "start": 31.134937,
+      "end": 31.614937,
+      "confidence": 1.0,
+      "punctuated_word": "hidden"
+    },
+    {
+      "word": "wall",
+      "start": 31.614937,
+      "end": 31.934937,
+      "confidence": 1.0,
+      "punctuated_word": "wall"
+    },
+    {
+      "word": "in",
+      "start": 31.934937,
+      "end": 32.174934,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "that",
+      "start": 32.174934,
+      "end": 32.334938,
+      "confidence": 1.0,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "house",
+      "start": 32.334938,
+      "end": 32.974937,
+      "confidence": 0.98999023,
+      "punctuated_word": "house,"
+    },
+    {
+      "word": "and",
+      "start": 33.614937,
+      "end": 33.774937,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "it",
+      "start": 33.774937,
+      "end": 34.01494,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "still",
+      "start": 34.01494,
+      "end": 34.494934,
+      "confidence": 0.9980469,
+      "punctuated_word": "still"
+    },
+    {
+      "word": "became",
+      "start": 34.494934,
+      "end": 34.894936,
+      "confidence": 1.0,
+      "punctuated_word": "became"
+    },
+    {
+      "word": "his",
+      "start": 34.894936,
+      "end": 35.134937,
+      "confidence": 1.0,
+      "punctuated_word": "his"
+    },
+    {
+      "word": "tomb",
+      "start": 35.134937,
+      "end": 35.534935,
+      "confidence": 0.9996745,
+      "punctuated_word": "tomb."
+    }
+  ],
+  "metadata": {
+    "model": "deepgram-nova-3",
+    "language": "en",
+    "confidence": 0
+  }
+}

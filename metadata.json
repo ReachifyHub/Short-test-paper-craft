@@ -1,0 +1,6 @@
+{
+  "name": "Spencer Estate — Blueprint of a Tomb",
+  "description": "A 2.5D pop-up paper-craft diorama storytelling experience synced to narrated lore audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
