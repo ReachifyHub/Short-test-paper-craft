@@ -18,7 +18,6 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         defaultProps={{
           showCaptions: true,
-          showHeader: true,
         }}
       />
       <Composition
@@ -30,7 +29,6 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{
           showCaptions: true,
-          showHeader: true,
         }}
       />
     </>

@@ -219,9 +219,8 @@ export default function App() {
   const inputProps = useMemo<MainCompositionProps>(
     () => ({
       showCaptions,
-      showHeader: !cleanMode,
     }),
-    [showCaptions, cleanMode]
+    [showCaptions]
   );
 
   const containerBoxStyle =
